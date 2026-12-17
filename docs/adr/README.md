@@ -21,3 +21,4 @@ de por que se tentou o caminho anterior é o que evita repeti-lo.
 | [0007](0007-sem-dependencia-de-rede-externa.md) | A aplicação não busca nada de fora em runtime | Aceita |
 | [0008](0008-autorizacao-fail-closed-e-cache-de-sessao.md) | Autorização fail-closed e cache de sessão | Aceita |
 | [0009](0009-sessao-de-navegador-sem-token-no-cliente.md) | Sessão de navegador sem token no cliente | Aceita |
+| [0010](0010-imagens-runtime-scratch.md) | Imagens finais próprias em scratch | Aceita |
